@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="testpkg.carttest">
+        <methods>
+          <include name="quantityfieldlimitationcheck"/>
+          <include name="zipcodevalidation"/>
+          <include name="itemsincartvalidation"/>
+          <include name="removebuttonworking"/>
+          <include name="continueshoppingnavigation"/>
+          <include name="quantityfieldvaluechange"/>
+          <include name="updatebuttonworking"/>
+          <include name="browser_launch"/>
+          <include name="end"/>
+          <include name="couponcodevalidation"/>
+        </methods>
+      </class> <!-- testpkg.carttest -->
+      <class name="testpkg.producttest">
+        <methods>
+          <include name="specialcharacterinquantityfield"/>
+          <include name="browser_launch"/>
+          <include name="end"/>
+          <include name="alphabetinquantityfield"/>
+          <include name="zeroinquantityfield"/>
+          <include name="productaddtocartclick"/>
+        </methods>
+      </class> <!-- testpkg.producttest -->
+      <class name="testpkg.logregtest">
+        <methods>
+          <include name="specialcharactersinloginnamefield"/>
+          <include name="numbersinlastnamefield"/>
+          <include name="numbersinfirstnamefield"/>
+          <include name="numbersinloginnamefield"/>
+          <include name="browser_launch"/>
+          <include name="specialcharactersinfirstnamefield"/>
+          <include name="checkpasswordstrength"/>
+          <include name="specialcharactersinlastnamefield"/>
+          <include name="specialcharactersincityfield"/>
+          <include name="specialcharactersinaddressfield"/>
+          <include name="specialcharactersinzipcodefield"/>
+          <include name="numbersinaddressfield"/>
+          <include name="alphabetsinzipcodefield"/>
+          <include name="checkconfirmpasswordstrength"/>
+          <include name="numbersincityfield"/>
+          <include name="end"/>
+          <include name="loginverification" invocation-numbers="0 1 2"/>
+        </methods>
+      </class> <!-- testpkg.logregtest -->
+      <class name="testpkg.hometest">
+        <methods>
+          <include name="searchfunctionfromdropdown"/>
+          <include name="searchfunctionbyvalue"/>
+          <include name="browser_launch"/>
+          <include name="end"/>
+        </methods>
+      </class> <!-- testpkg.hometest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
